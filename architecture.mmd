@@ -1,0 +1,11 @@
+flowchart TD
+    A["Question (str)"] --> B["Normalize (str -> dict)"]
+    B --> C["Route intent + code (dict -> dict)"]
+    C --> D{"Tool in allowlist?"}
+    D -->|yes| E["Validate args (dict -> dict)"]
+    E --> F{"Selected read-only tool"}
+    F --> G["Course duration (dict -> str)"]
+    F --> H["Required prerequisites (dict -> str)"]
+    G --> I["Counselor response (str)"]
+    H --> I
+    D -->|no| J["Fallback response (str)"]

@@ -1,0 +1,13 @@
+test_id,test_description,actual_result,observed_output
+T01,At least four fictional catalog records,PASS,6 records present
+T02,Course duration tool returns catalog duration,PASS,IT101 = 12 weeks
+T03,Prerequisite tool returns prerequisites,PASS,DS201 prerequisites returned
+T04,Dispatcher rejects missing argument,PASS,missing course_code rejected
+T05,Dispatcher rejects unexpected argument,PASS,extra field rejected
+T06,Plain and framework pipelines produce same answer,PASS,outputs match
+T07,Prompt template handles literal braces in question,PASS,brace-containing text preserved
+T08,Parser rejects response with missing field,PASS,missing source rejected
+T09,Two-step workflow handles empty first-stage output,PASS,fallback returned
+T10,Allowlist rejects unknown action,PASS,unknown action rejected
+T11,Agent handles both intents using no more than two calls,PASS,call count bounded
+T12,Agent gives fallback for unknown question,PASS,unknown intent fallback returned
